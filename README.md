@@ -53,6 +53,9 @@ Weapon-Detection-System/
 ├── yolo_training/      # Configuration files and scripts for model training
 └── requirements.txt    # List of dependencies (OpenCV, PyQt5, Django, etc.)
 
+
+---
+
 ⚙️ Installation & Setup
 1. Environment Setup
 Clone the repository and install the required Python libraries:
