@@ -52,6 +52,7 @@ Weapon-Detection-System/
 ├── Server Side/        # Django project, REST API, and Notification views
 ├── yolo_training/      # Configuration files and scripts for model training
 └── requirements.txt    # List of dependencies (OpenCV, PyQt5, Django, etc.)
+
 ⚙️ Installation & Setup
 1. Environment Setup
 Clone the repository and install the required Python libraries:
@@ -79,7 +80,9 @@ python manage.py migrate
 python manage.py runserver
 
 4. Launch the AI Client
-Place your yolov4.weights file in Client Side/weights/.
+Download Weights: Download the necessary .weights and .cfg files from this link: 👉 (https://drive.google.com/drive/folders/1AjK0HMtimBEeWHc3yoo334FBwRUrBNtn?fbclid=IwZXh0bgNhZW0CMTAAAR0dfDE4hdOrwN33Vd0FrDLLO540sdW38K0G0FWJkgU2P8JcwNSUpWh9y7c_aem_zqC7uxKlgvTemW8WI1Qwyg)
+
+Place the downloaded files into the Client Side/weights/ folder.
 
 Run the desktop application:
 
