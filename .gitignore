@@ -1,0 +1,38 @@
+# === 1. Security & Local Settings ===
+.env
+Server Side/.env
+db.sqlite3
+Server Side/db.sqlite3
+.vscode/
+.idea/
+Client Side/.idea/
+
+# === 2. Python & Environment ===
+__pycache__/
+**/__pycache__/
+*.pyc
+.virtualenvs/
+venv/
+
+# === 3. Datasets & Media (Heavy Files) ===
+*.jpg
+*.png
+*.jpeg
+*.mp4
+*.zip
+media/
+Server Side/media/
+yolo_training/data/
+Client Side/saved_frame/
+Client Side/saved_frame.jpg
+dev/
+test/
+labelImg/
+
+# === 4. AI Models (Weights) & Text ===
+*.weights
+*.txt
+!requirements.txt
+
+Client Side/weights/*
+!Client Side/weights/.gitkeep
