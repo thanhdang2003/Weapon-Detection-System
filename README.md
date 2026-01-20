@@ -105,10 +105,12 @@ python main.py
 
 ## 🔄 System Workflow (How to Use)
 
-| Step | Action | Description |
-|: ----:|:-------|:------------|
-| 1️⃣ | **Authentication** | Open the Desktop Client and log in with your authorized account. |
-| 2️⃣ | **Detection** | Click the **Start Camera** button. The PyQt5 client will begin analyzing frames in real-time. |
-| 3️⃣ | **Trigger** | If any of the 9 weapon types are detected with >50% confidence, the system captures the current frame. |
-| 4️⃣ | **Alerting** | The client sends the image and metadata to the Django Server via the API. |
-| 5️⃣ | **Notification** | The server saves the record and immediately sends an **SMS via Twilio** and an **Email** with the captured frame to the registered security contacts. |
+1. **Authentication** — Open the Desktop Client and log in with your authorized account. 
+
+2. **Detection** — Click the **Start Camera** button. The PyQt5 client will begin analyzing frames in real-time.
+
+3. **Trigger** — If any of the 9 weapon types are detected with >50% confidence, the system captures the current frame.
+
+4. **Alerting** — The client sends the image and metadata to the Django Server via the API.
+
+5. **Notification** — The server saves the record and immediately sends an **SMS via Twilio** and an **Email** with the captured frame to the registered security contacts.
